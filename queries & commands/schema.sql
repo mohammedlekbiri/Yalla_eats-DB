@@ -47,3 +47,5 @@
       
 ---- to verifiy tables existance ( \dt )
 ---- to verifiy table plat ( \d plat )
+
+
